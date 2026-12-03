@@ -13,10 +13,9 @@ dotnet run
 For Standalone Exe:
 
 ```powershell
-dotnet publish MemoryCleanerApp.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true
+dotnet publish .\MemoryCleanerApp.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:DebugType=None -p:DebugSymbols=false -m:1 -o .\standalone
 ```
 
-it will be under `bin\Release\net8.0-windows10.0.19041.0\win-
-  x64\publish\MemoryCleaner.exe`
+it will be under `standalone\MemoryCleaner.exe`
 
 ## Based on [theantipopau/omencore](https://github.com/theantipopau/omencore)
